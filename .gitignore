@@ -1,0 +1,17 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Word lock/temp files
+~$*.docx
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local results / large regenerable artifacts (not part of the published study)
+output/synth/
+output/geo/
+output/diffsoup_*/
+*.log
